@@ -10,3 +10,7 @@ for (const book of books) {
   row.innerHTML = `<td>${book.title}</td><td>${book.author}</td><td>${book.finishedOn}</td>`;
   tbody.appendChild(row);
 }
+
+const count = document.createElement("p");
+count.textContent = `読んだ本：${books.length}冊`;
+document.body.appendChild(count);
